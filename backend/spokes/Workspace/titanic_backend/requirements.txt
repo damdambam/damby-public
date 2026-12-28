@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+xgboost-cpu; platform_system == "Linux"
+xgboost; platform_system != "Linux"
